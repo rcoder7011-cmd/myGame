@@ -1,0 +1,16 @@
+{
+  "name": "RcX.Games.Shared",
+  "rootNamespace": "RcX.Games.Shared",
+  "references": [
+    "RcX.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
